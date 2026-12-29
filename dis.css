@@ -1,0 +1,35 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0c0c0e; color: #e8e8ea; font: 15px/1.45 system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+h1 { font-size: 26px; font-weight: 600; margin: 0 0 6px; letter-spacing: .01em; }
+.sub { margin: 0 0 28px; color: #9a9aa2; }
+.sub b { color: #cfe; font-weight: 600; }
+
+.envio { display: flex; align-items: baseline; gap: 14px; padding: 18px 20px; border: 1px dashed #3a3a42;
+  border-radius: 14px; cursor: pointer; transition: border-color .15s, background .15s; }
+.envio:hover, .envio.arrastando { border-color: #78dca0; background: rgba(120, 220, 160, .05); }
+.envio span { font-weight: 600; }
+.envio small { color: #8a8a92; }
+.estado { min-height: 1.4em; color: #9a9aa2; margin: 10px 2px 18px; }
+.estado.erro { color: #ff8a80; }
+
+.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.item { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 12px;
+  padding: 12px 14px; border-radius: 12px; background: #141417; border: 1px solid #222228; }
+.item.site { grid-template-columns: 1fr; }
+.item.on { border-color: rgba(120, 220, 160, .5); box-shadow: 0 0 22px rgba(120, 220, 160, .12); }
+.esc { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+input[type=radio] { accent-color: #78dca0; width: 16px; height: 16px; }
+.campos { display: grid; gap: 4px; min-width: 0; }
+.campos input { width: 100%; background: transparent; border: 1px solid transparent; border-radius: 6px;
+  color: inherit; font: inherit; padding: 2px 6px; }
+.campos input:hover { border-color: #2c2c33; }
+.campos input:focus { border-color: #78dca0; outline: none; background: #0f0f12; }
+.campos .nome { font-weight: 600; }
+.campos .nota { color: #a8a8b0; font-size: 13.5px; }
+.medidas { color: #74747c; font-size: 12px; padding: 0 6px; font-variant-numeric: tabular-nums; }
+button { background: none; border: 1px solid #2c2c33; color: #ccc; border-radius: 8px; padding: 6px 10px;
+  cursor: pointer; font: inherit; }
+button:hover { color: #fff; border-color: #55555e; }
+button.apagar:hover { color: #ff8a80; border-color: #ff8a80; }

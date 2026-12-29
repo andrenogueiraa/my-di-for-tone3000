@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "TONE3000 — Meu DI",
+  "version": "0.1.0",
+  "description": "Toca os SEUS DIs de guitarra no preview do TONE3000, no lugar dos DIs da lista do site.",
+  "permissions": ["storage", "unlimitedStorage"],
+  "action": { "default_title": "Meus DIs" },
+  "background": { "service_worker": "fundo.js" },
+  "options_ui": { "page": "dis.html", "open_in_tab": true },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tone3000.com/*", "https://tone3000.com/*"],
+      "js": ["principal.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://www.tone3000.com/*", "https://tone3000.com/*"],
+      "js": ["ponte.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

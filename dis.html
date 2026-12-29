@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Meus DIs — TONE3000</title>
+  <link rel="stylesheet" href="dis.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Meus DIs</h1>
+      <p class="sub">Escolha um DI e ele toca no preview de qualquer tom do TONE3000, no lugar do que estiver na lista "Input" do site. Na página do tom, a pílula <b>DI</b> no canto inferior esquerdo troca sem sair dali.</p>
+    </header>
+
+    <label class="envio" id="envio">
+      <input type="file" id="arquivos" accept="audio/*,.wav,.flac" multiple hidden>
+      <span>+ Adicionar DIs</span>
+      <small>wav, flac, mp3 (aiff não: o Chrome não lê) — vira 48 kHz mono 24 bits, como os do site</small>
+    </label>
+    <p class="estado" id="estado" role="status"></p>
+
+    <ul id="lista" class="lista">
+      <li class="item site">
+        <label class="esc"><input type="radio" name="ativo" value=""> <span>Os do site (lista "Input")</span></label>
+      </li>
+    </ul>
+  </main>
+  <script type="module" src="dis.js"></script>
+</body>
+</html>
