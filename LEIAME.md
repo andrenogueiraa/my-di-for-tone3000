@@ -1,4 +1,4 @@
-# TONE3000 — Meu DI
+# My DI for TONE3000
 
 Extensão do Chrome que toca os **seus** DIs de guitarra no preview do TONE3000, no lugar
 dos DIs da lista "Input" do site. Os arquivos ficam no seu navegador: nada é enviado.

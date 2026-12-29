@@ -1,4 +1,4 @@
-# TONE3000 — Meu DI ("my DI")
+# My DI for TONE3000
 
 A Chrome extension that plays **your own** guitar DIs in the TONE3000 web preview, in place
 of the demo clips in the site's "Input" list. Files stay in your browser; nothing is uploaded.

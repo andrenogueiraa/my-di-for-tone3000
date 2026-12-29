@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "TONE3000 — Meu DI",
+  "name": "My DI for TONE3000",
   "version": "0.1.0",
-  "description": "Toca os SEUS DIs de guitarra no preview do TONE3000, no lugar dos DIs da lista do site.",
+  "description": "Play your own guitar DIs in the TONE3000 web preview, in place of the demo clips.",
   "permissions": ["storage", "unlimitedStorage"],
   "action": { "default_title": "Meus DIs" },
   "background": { "service_worker": "fundo.js" },
